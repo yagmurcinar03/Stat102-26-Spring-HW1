@@ -87,3 +87,4 @@ text(x = mean(range(chisq)),
 text(x = mean(range(chisq)),
      y = max(hist(chisq, plot=FALSE, probability=TRUE)$density*1.18),
      labels = paste("Variance =", round(var_chisq,3)))
+## to observe the empirical behaviours of the sampling distributions, we run this code several times
